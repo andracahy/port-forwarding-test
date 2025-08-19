@@ -280,8 +280,8 @@ MIT License - see LICENSE file for details.
 
 ## 🔗 Links
 
-- **Live Demo**: [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https://github.com/srjuanto/port-forwarding-test)
-- **Repository**: [GitHub](https://github.com/srjuanto/port-forwarding-test)
+- **Live Demo**: [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https://github.com/andracahy/port-forwarding-test)
+- **Repository**: [GitHub](https://github.com/andracahy/port-forwarding-test)
 - **Documentation**: [Next.js](https://nextjs.org/docs)
 - **Deployment**: [Vercel](https://vercel.com/docs)
 
